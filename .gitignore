@@ -1,0 +1,36 @@
+# Compilados de Java
+*.class
+*.jar
+*.war
+
+# Carpetas de NetBeans
+build/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Carpetas de IntelliJ y otros IDEs
+.idea/
+*.iml
+.vscode/
+
+# Base de datos Derby (se crea automaticamente al ejecutar)
+FidecomproDB/
+derby.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de log y temporales
+*.log
+*.tmp
+
+# Facturas generadas (output de la app)
+FAC-*.txt
+
+# Backup de archivos
+*~
+*.bak
