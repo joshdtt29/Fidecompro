@@ -75,7 +75,7 @@ fidecompro/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TuUsuario/fidecompro.git
+git clone https://github.com/joshdtt29/fidecompro.git
 cd fidecompro
 ```
 
@@ -164,7 +164,7 @@ Credenciales por defecto:
 
 ## Autor
 
-**Josué Daniel Torres Toribio**
+**Josue Torres**
 Estudiante de Ingeniería en Ciberseguridad
 Universidad Fidélitas - I Cuatrimestre 2026
 
